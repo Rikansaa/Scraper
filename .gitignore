@@ -1,6 +1,0 @@
-node_modules/
-.env
-*.log
-mb-token.txt
-response.html
-.gitignore
