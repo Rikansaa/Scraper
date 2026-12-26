@@ -1,1 +1,1 @@
-console.log("tapi bohong");
+console.log("tapi bohong")
