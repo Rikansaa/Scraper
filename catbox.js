@@ -21,13 +21,13 @@ async function upload(file) {
   return data.trim()
 }
 
-;(async () => {
+(async () => {
   const file = process.argv[2]
   if (!file) return console.log('Usage: node catbox.js <image>')
 
   try {
     console.log(await upload(file))
   } catch (err) {
-    console.log('Error:', err.response?.data || err.message)
+    console.log(err)
   }
 })()
