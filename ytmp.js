@@ -1,11 +1,11 @@
 const axios = require('axios');
 
-const SITE = (process.env.YTMP3_SITE || 'https://ytmp3.ng').replace(/\/+$/, '');
-const APISYU = (process.env.YTMP3_API || 'https://apisyu.com').replace(/\/+$/, '');
-const PROGRES = process.env.YTMP3_PROGRES || 'https://p.lbserver.xyz/api/progress';
+const SITE = ('https://ytmp3.ng').replace(/\/+$/, '');
+const APISYU = ('https://apisyu.com').replace(/\/+$/, '');
+const PROGRES = 'https://p.lbserver.xyz/api/progress';
 
 const UA =
-  'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36';
+  'User-Agent: Mozilla/5.0 (X11; Linux x86_64; rv:162.0) Gecko/20100101 Firefox/162.0';
 
 const KUALITAS = {
   mp3: [320, 256, 192, 128, 64],
